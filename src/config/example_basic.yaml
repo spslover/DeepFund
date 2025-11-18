@@ -1,0 +1,24 @@
+# Basic DeepFund Configuration Example
+# This configuration runs analysts in parallel without a planner
+
+exp_name: "basic_example"
+
+# Tickers to trade
+tickers:
+  - AAPL
+  - MSFT
+  - GOOGL
+
+# Planner mode: false = run all analysts in parallel
+planner_mode: false
+
+# Analysts to run
+workflow_analysts:
+  - technical_analyst
+  - fundamental_analyst
+  - sentiment_analyst
+
+# LLM model settings
+llm:
+  provider: "openai"
+  model: "gpt-4"

@@ -1,0 +1,33 @@
+# Advanced DeepFund Configuration Example
+# This configuration uses planner mode for dynamic analyst selection
+
+exp_name: "advanced_planner_example"
+
+# Tickers to trade
+tickers:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - TSLA
+  - NVDA
+
+# Planner mode: true = planner selects which analysts to run
+planner_mode: true
+
+# Available analysts for planner to choose from
+workflow_analysts:
+  - technical_analyst
+  - fundamental_analyst
+  - sentiment_analyst
+  - risk_analyst
+  - macro_analyst
+  - quantitative_analyst
+
+# LLM model settings
+llm:
+  provider: "openai"
+  model: "gpt-4"
+
+# Optional: Advanced settings
+initial_cash: 100000.0
+max_positions: 10
