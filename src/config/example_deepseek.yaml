@@ -1,0 +1,22 @@
+# DeepFund Configuration with DeepSeek LLM
+# This example uses DeepSeek as the LLM provider
+
+exp_name: "deepseek_example"
+
+# Tickers to trade
+tickers:
+  - AAPL
+  - TSLA
+
+# Planner mode disabled for faster execution
+planner_mode: false
+
+# Analysts to run
+workflow_analysts:
+  - technical_analyst
+  - risk_analyst
+
+# LLM model settings - using DeepSeek
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
